@@ -1,0 +1,3 @@
+# Uma linha por perfil. Pode ser username ou URL completa.
+# exemplo_perfil_1
+# https://example.com/perfil/exemplo_perfil_2
